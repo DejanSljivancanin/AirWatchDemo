@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AirWatch — Kvalitet vazduha i pametno kretanje</title>
+    <meta
+      name="description"
+      content="Platforma za praćenje kvaliteta vazduha u Crnoj Gori, personalizovane preporuke za kretanje, GPS praćenje kilometara, takmičenja, prijatelje i fitnes šop."
+    />
+    <meta property="og:title" content="AirWatch — Kvalitet vazduha i pametno kretanje" />
+    <meta
+      property="og:description"
+      content="Pratite indeks kvaliteta vazduha sa EPA stanica u Crnoj Gori, dobijajte personalizovane preporuke, bilježite kilometre i osvajajte poene."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/mobile-demo.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+      <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
+          <button
+            id="brand-home-btn"
+            type="button"
+            class="text-xl font-bold tracking-tight text-slate-900 font-display whitespace-nowrap shrink-0"
+          >
+            AirWatch
+          </button>
+
+          <nav
+            id="header-nav"
+            class="flex items-center gap-6 overflow-x-auto text-sm font-medium text-slate-600"
+          ></nav>
+
+          <div id="header-auth-btn" class="shrink-0"></div>
+        </div>
+      </header>
+
+      <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8">
+        <div role="status" style="background:#fff7df;color:#624600;border:1px solid #dfbd61;border-radius:10px;padding:14px 18px;margin-bottom:20px;font:600 14px system-ui;">DEMO WEB APLIKACIJA · Sva mjerenja kvaliteta vazduha su simulirana. Profil, poeni, prijatelji i narudžbine su probni i resetuju se osvježavanjem stranice. Ne koristite ove vrijednosti za odluke o zdravlju i ne unosite stvarne lične podatke.</div><div id="epa-error-banner"></div>
+        <div id="main-tab-content"></div>
+      </main>
+
+      <footer class="bg-white border-t border-slate-200 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
+          <span>AirWatch Crna Gora · Zdravstveno prilagođeno praćenje kilometara</span>
+          <span>
+            Izvor mjerenja:
+            <a
+              href="https://www.epa.org.me/vazduh/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline hover:text-slate-800"
+            >
+              Agencija za zaštitu životne sredine Crne Gore (epa.org.me)
+            </a>
+          </span>
+        </div>
+      </footer>
+
+      <div id="auth-modal-root"></div>
+      <div id="profile-modal-root"></div>
+    </div>
+
+    <script src="./vendor/leaflet.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
